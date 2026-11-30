@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nightfall Zombies Support</title>
+<style>
+body{margin:0;background:#0d0b10;color:#F2EDE4;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:40px 16px}
+main{max-width:680px;margin:0 auto;display:grid;gap:22px}
+h1{font-size:2rem;margin:0;letter-spacing:.04em}
+h1 span{color:#FF3B30}
+h2{font-size:1.1rem;color:#F5C542;margin:0 0 6px}
+section{background:#1c1820;padding:18px 20px;border-radius:12px}
+p{margin:0 0 8px}
+.muted{color:#B9B0A6;font-size:.9rem}
+a{color:#ff7a6e}
+.mail{font-size:1.15rem;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<div><h1>NIGHT<span>FALL</span></h1><p class="muted">Zombies. Round after round. How high can you go?</p></div>
+<section>
+<h2>Contact support</h2>
+<p>Questions, bugs or purchase problems? Email:</p>
+<p class="mail">nightfallzombieshooter@gmail.com</p>
+<p class="muted">Put "Nightfall" in the subject and include your phone model and what happened.</p>
+</section>
+<section>
+<h2>Common questions</h2>
+<p><b>I bought Remove Ads but still see ads.</b> Open Settings and tap Restore. Videos you choose to watch (revive, free gun, free perk) always stay available.</p>
+<p><b>New phone?</b> Sign in with the same Apple ID, open Settings and tap Restore.</p>
+<p><b>How do I revive?</b> When you go down, tap Revive and watch a short video to keep your round.</p>
+<p><b>Leaderboard not showing?</b> Sign in to Game Center in your iPhone's Settings, then reopen the game.</p>
+</section>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
